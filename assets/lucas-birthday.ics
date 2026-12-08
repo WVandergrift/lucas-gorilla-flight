@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Birthday Post//Lucas Invite//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lucas-turns-ten-20270102@wvandergrift.github.io
+DTSTAMP:20261208T020000Z
+DTSTART:20270102T170000Z
+DTEND:20270102T190000Z
+SUMMARY:Lucas's 10th Birthday
+LOCATION:Urban Air Adventure Park\, Battlefield Mall\, 2825 South 
+ Glenstone Avenue\, Springfield\, MO 65804
+DESCRIPTION:RSVP to Amanda at 417-838-2203 by December 20.\nParty 
+ waiver: 
+ https://booking.urbanairparks.com/waiver?confirmation=1546443-meoekflg
+URL:https://wvandergrift.github.io/lucas-air-club/
+END:VEVENT
+END:VCALENDAR
